@@ -1,34 +1,65 @@
 <p>
-  <img src="assets/profile-header.svg" width="100%" alt="Eshan Ashwani Gupta, GenAI and Agentic AI Developer. B.Tech in Electronics, 2027. Building Ryujin AI with Python, FastAPI, LangGraph, multi-agent systems, and RAG." />
+  <img src="assets/header-animated.svg" width="100%" alt="Eshan Gupta — GenAI and Agentic AI Developer. Building AI applications with Python, FastAPI, and LangGraph." />
 </p>
 
-I build AI applications that connect language models, tools, and data — from document research to stateful agent workflows.
+I build AI applications that connect language models, tools, and data—document research, specialist workflows, and saved conversations.
 
-[`ls projects/`](https://github.com/eshan202005?tab=repositories) &nbsp; · &nbsp; [`cd ryujin-ai/`](https://github.com/eshan202005/Ryujin-AI)
+**Seeking AI engineering internships · B.Tech Electronics Engineering, MITS Gwalior · 2027**
 
-### `01 / projects`
+### [Portfolio](https://eshangupta.vercel.app) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/eshan-ashwani-gupta-54a290388/) &nbsp; · &nbsp; [Email](mailto:eshangupta.prof@gmail.com)
 
-<p>
-  <a href="https://github.com/eshan202005/Ryujin-AI"><img src="assets/project-ryujin.svg" width="100%" alt="Ryujin AI: a multi-agent workspace with supervisor routing, shared RAG, and persistent memory. Built with Python, LangGraph, FastAPI, and ChromaDB." /></a>
-</p>
+---
 
-<p>
-  <a href="https://github.com/eshan202005/AI-Research-Assitant"><img src="assets/project-research.svg" width="49%" alt="AI Research Assistant: question answering across multiple PDFs using LangChain, ChromaDB, and FastAPI." /></a>
-  <a href="https://github.com/eshan202005/AI-Mock-Interviewer-Modern-"><img src="assets/project-interviewer.svg" width="49%" alt="AI Mock Interviewer: resume-based questions, voice answers, and structured feedback. Built with Python, FastAPI, and React." /></a>
-</p>
+## Selected work
 
-### `02 / toolkit`
+<a href="https://github.com/eshan202005/Ryujin-AI"><img src="assets/ryujin-animated.svg" width="100%" alt="Ryujin AI. Animated illustration of a supervisor routing requests to General, Research, Coding, and Writing agents." /></a>
 
-<img src="assets/profile-toolkit.svg" width="100%" alt="AI: LangChain, LangGraph, LangSmith, RAG, tool calling, multi-agent workflows. Models and APIs: OpenAI, Claude, Groq, Gemini, Hugging Face, Whisper. Backend: Python, SQL, FastAPI, REST APIs, Streamlit. Databases: PostgreSQL, MySQL, SQLite, ChromaDB, FAISS. Tools: Git, GitHub, Jupyter, VS Code, Codex. Deployment: Render, Vercel, Neon." />
+**Ryujin AI** — A multi-agent workspace for research, coding, writing, and working with uploaded PDFs.
 
-**CS foundations:** Data Structures & Algorithms · Object-Oriented Programming · DBMS · Operating Systems · Computer Networks
+- A supervisor selects a specialist workflow for each request.
+- Conversation-scoped document retrieval, streaming responses, and saved thread state.
+- FastAPI backend and Streamlit interface, with LangSmith tracing.
 
-### `03 / learning`
-
-From retrieval pipelines to stateful agents — building projects to understand the systems underneath.
-
-[LangChain experiments](https://github.com/eshan202005/Langchain-learning-and-basics) · [LangGraph and agentic AI](https://github.com/eshan202005/Mastering-LangGraph-and-Agentic-AI) · [All repositories](https://github.com/eshan202005?tab=repositories)
+[Source code](https://github.com/eshan202005/Ryujin-AI) · [Architecture and setup](https://github.com/eshan202005/Ryujin-AI#readme) · [Project overview](https://eshangupta.vercel.app/#ryujin-card)
 
 <br />
 
-<img src="assets/profile-footer.svg" width="100%" alt="git commit -m keep building. Eshan202005." />
+<a href="https://github.com/eshan202005/AI-Mock-Interviewer-Modern-"><img src="assets/interviewer-animated.svg" width="100%" alt="AI Mock Interviewer. Interface illustration showing coding, technical, and voice practice with an animated waveform." /></a>
+
+**AI Mock Interviewer** — Interview practice with résumé-based questions, a coding editor, and voice interactions.
+
+- Coding, technical, and voice interview modes.
+- AI-generated questions and structured feedback.
+- FastAPI, Groq, Whisper speech transcription, and PostgreSQL.
+
+[Source code](https://github.com/eshan202005/AI-Mock-Interviewer-Modern-) · [Live demo](https://ai-mock-interviewer-modern.vercel.app/) · [Project overview](https://eshangupta.vercel.app/#interviewer-card)
+
+<sub>The project graphics are workflow and interface illustrations. Open the projects to explore their implementations.</sub>
+
+## What I build with
+
+| Area | Tools |
+| --- | --- |
+| Agents and retrieval | LangGraph, LangChain, LangSmith, ChromaDB, FAISS |
+| Applications and data | Python, FastAPI, SQL, PostgreSQL, Streamlit |
+| Development and deployment | Git, GitHub, Render, Vercel, Neon |
+
+<details>
+<summary>More tools and foundations</summary>
+
+Model integrations include OpenAI, Claude, Gemini, Groq, Hugging Face, and Whisper. I also work with SQLite, MySQL, Jupyter, and VS Code.
+
+CS foundations I study include data structures and algorithms, object-oriented programming, databases, operating systems, and computer networks.
+
+</details>
+
+## Currently exploring
+
+Retrieval evaluation, hybrid search, reranking, and context management. My next focus is measuring agent behavior and improving reliability through task-specific evaluations.
+
+[LangChain experiments](https://github.com/eshan202005/Langchain-learning-and-basics) · [LangGraph learning](https://github.com/eshan202005/Mastering-LangGraph-and-Agentic-AI) · [PDF research assistant](https://github.com/eshan202005/AI-Research-Assitant)
+
+---
+
+**Have an AI engineering internship or a project to discuss?**  
+Reach me at [eshangupta.prof@gmail.com](mailto:eshangupta.prof@gmail.com), connect on [LinkedIn](https://www.linkedin.com/in/eshan-ashwani-gupta-54a290388/), or explore my [portfolio](https://eshangupta.vercel.app).
