@@ -1,5 +1,5 @@
 <p>
-  <img src="assets/profile-header.svg" width="100%" alt="Eshan Ashwani Gupta, GenAI and Agentic AI Developer. B.Tech in Electronics, 2027. Building Ryujin AI with Python, FastAPI, LangGraph, multi-agent systems, and RAG." />
+  <img src="assets/profile-header-coding.svg" width="100%" alt="Eshan Ashwani Gupta — GenAI and Agentic AI Developer. An animated coding character types at a desk beside Eshan’s skills and education." />
 </p>
 
 <p>

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img"><title>Eshan Ashwani Gupta — AI engineering, agents and retrieval</title><rect x="1" y="1" width="1198" height="598" rx="14" fill="#161b22" stroke="#30363d"/><g font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace"><path d="M1 50H1199" stroke="#30363d"/><circle cx="28" cy="26" r="5" fill="#b16867"/><circle cx="48" cy="26" r="5" fill="#b39965"/><circle cx="68" cy="26" r="5" fill="#72a486"/><text x="600" y="32" font-size="16" fill="#8b949e" text-anchor="middle">eshan@github — profile.ts</text><defs>
+ <radialGradient id="coding-glow"><stop stop-color="#254967" stop-opacity=".5"/><stop offset="1" stop-color="#161b22" stop-opacity="0"/></radialGradient>
+ <linearGradient id="hoodie" x2=".8" y2="1"><stop stop-color="#79c0ff"/><stop offset="1" stop-color="#3d7299"/></linearGradient>
+ <linearGradient id="screen-frame" x2="1" y2="1"><stop stop-color="#435266"/><stop offset="1" stop-color="#26313f"/></linearGradient>
+ <linearGradient id="desk-edge" x2="1"><stop stop-color="#46556a"/><stop offset="1" stop-color="#263241"/></linearGradient>
+ <clipPath id="coding-scene-clip"><rect width="420" height="438" rx="8"/></clipPath>
+</defs>
+<style>
+ .code-hand-a{animation:hand-a 1.1s ease-in-out infinite;transform-origin:177px 265px}
+ .code-hand-b{animation:hand-b 1.1s ease-in-out infinite;transform-origin:183px 274px}
+ .code-breathe{animation:code-breathe 4s ease-in-out infinite}
+ .screen-cursor{animation:code-blink 1.4s steps(1,end) infinite}
+ .screen-line{animation:code-line 6s ease-in-out infinite;transform-origin:220px 100px}
+ .screen-line-two{animation-delay:1.8s}
+ .cup-steam{animation:steam-rise 3.8s ease-in-out infinite}
+ @keyframes hand-a{0%,100%{transform:rotate(0)}50%{transform:rotate(-2.5deg)}}
+ @keyframes hand-b{0%,100%{transform:rotate(-1deg)}50%{transform:rotate(2deg)}}
+ @keyframes code-breathe{0%,100%{transform:translateY(0)}50%{transform:translateY(1.5px)}}
+ @keyframes code-blink{0%,49%{opacity:1}50%,100%{opacity:.12}}
+ @keyframes code-line{0%,15%,85%,100%{transform:scaleX(.7)}35%,65%{transform:scaleX(1)}}
+ @keyframes steam-rise{0%,100%{opacity:.2;transform:translateY(0)}50%{opacity:.65;transform:translateY(-7px)}}
+ @media(prefers-reduced-motion:reduce){.code-hand-a,.code-hand-b,.code-breathe,.screen-cursor,.screen-line,.cup-steam{animation:none}}
+</style>
+<g transform="translate(25 79)" clip-path="url(#coding-scene-clip)" aria-label="An animated boy coding at a desk">
+ <ellipse cx="215" cy="207" rx="210" ry="198" fill="url(#coding-glow)"/>
+ <g fill="none" stroke="#79c0ff" opacity=".13"><circle cx="213" cy="200" r="174"/><path d="M35 200H392M214 22V375" stroke-dasharray="2 9"/></g>
+ <ellipse cx="218" cy="412" rx="174" ry="14" fill="#0d1117" opacity=".8"/>
+ <g fill="#79c0ff" font-size="22" opacity=".38"><text x="43" y="88">&lt;/&gt;</text><text x="347" y="41">{ }</text></g>
+ <!-- Workstation -->
+ <path d="M282 218V274M257 277H309" stroke="#687d96" stroke-width="9" stroke-linecap="round"/>
+ <rect x="176" y="62" width="232" height="164" rx="13" fill="url(#screen-frame)" stroke="#667990"/>
+ <rect x="184" y="70" width="216" height="145" rx="7" fill="#0d1722"/>
+ <path d="M184 92H400" stroke="#2c3e50"/>
+ <g fill="#718599"><circle cx="197" cy="81" r="2.5"/><circle cx="207" cy="81" r="2.5"/><circle cx="217" cy="81" r="2.5"/></g>
+ <rect x="191" y="100" width="18" height="105" rx="2" fill="#142131"/>
+ <g stroke="#3c5269" stroke-width="2" stroke-linecap="round"><path d="M197 108H201M197 121H201M197 134H201M197 147H201M197 160H201M197 173H201M197 186H201"/></g>
+ <g fill="none" stroke-width="4.5" stroke-linecap="round">
+  <path d="M221 108H247M255 108H289" stroke="#b8a1d9"/>
+  <path d="M232 122H275M283 122H343" stroke="#79c0ff"/>
+  <path d="M232 136H253M261 136H319" stroke="#8fbc8f" class="screen-line"/>
+  <path d="M232 150H283M291 150H358" stroke="#d2a86a"/>
+  <path d="M232 164H269M277 164H328" stroke="#79c0ff" class="screen-line screen-line-two"/>
+  <path d="M221 190H244" stroke="#b8a1d9"/>
+ </g>
+ <rect x="253" y="183" width="5" height="13" rx="1" fill="#8fbc8f" class="screen-cursor"/>
+ <circle cx="292" cy="220" r="2" fill="#79c0ff"/>
+ <!-- Chair and legs -->
+ <path d="M91 282V387M69 399L91 388L114 399" fill="none" stroke="#46576c" stroke-width="9" stroke-linecap="round"/>
+ <rect x="58" y="194" width="34" height="103" rx="16" fill="#293443" stroke="#46576c"/>
+ <path d="M83 318H165" stroke="#344254" stroke-width="25" stroke-linecap="round"/>
+ <path d="M116 316L166 340L176 392" fill="none" stroke="#25384b" stroke-width="27" stroke-linecap="round"/>
+ <path d="M144 315L191 333L216 382" fill="none" stroke="#344e66" stroke-width="27" stroke-linecap="round"/>
+ <path d="M164 388Q174 380 185 390L201 402Q205 410 192 411H163Z" fill="#98aab9" stroke="#203247" stroke-width="3"/>
+ <path d="M203 382Q214 375 224 384L240 397Q244 405 231 406H205Z" fill="#bfd0da" stroke="#203247" stroke-width="3"/>
+ <!-- Developer -->
+ <g class="code-breathe">
+  <path d="M109 193Q132 185 156 200Q179 228 181 269L163 317Q130 328 89 309L91 239Q94 210 109 193Z" fill="url(#hoodie)" stroke="#305d80" stroke-width="2"/>
+  <path d="M106 207Q132 219 158 202L153 229Q125 243 105 224Z" fill="#315b7a"/>
+  <path d="M125 174L126 200Q139 211 152 197L148 169" fill="#d4a17f" stroke="#a6765b" stroke-width="2"/>
+  <path d="M158 231L164 284M115 234L108 285" stroke="#9bc9e8" stroke-width="2" opacity=".6"/>
+  <path d="M137 250V295" stroke="#b3d4eb" stroke-width="1.3" opacity=".4"/>
+  <path d="M107 280Q127 293 149 281" fill="none" stroke="#3b6b8e" stroke-width="2"/>
+  <!-- Face facing the monitor -->
+  <path d="M104 119Q119 92 151 104Q178 114 174 148L183 158L171 164Q170 186 150 189Q128 190 112 170Z" fill="#ecc2a0" stroke="#a98065" stroke-width="2"/>
+  <path d="M106 154Q87 120 108 96Q134 69 165 94Q184 105 173 131L159 119Q146 134 119 132L121 158L109 163Z" fill="#22242c" stroke="#41444e" stroke-width="2"/>
+  <path d="M105 110Q121 90 146 98M111 120Q126 109 145 108" fill="none" stroke="#5b5660" stroke-width="2" opacity=".65"/>
+  <path d="M159 142L169 141" stroke="#5d4336" stroke-width="2.7" stroke-linecap="round"/>
+  <circle cx="164" cy="150" r="2.5" fill="#343843"/>
+  <path d="M161 173Q167 177 172 172" fill="none" stroke="#a56d56" stroke-width="2" stroke-linecap="round"/>
+  <ellipse cx="117" cy="153" rx="9" ry="12" fill="#dbac88"/>
+  <!-- Headphones -->
+  <path d="M103 149Q88 94 125 91Q151 89 160 113" fill="none" stroke="#111923" stroke-width="10"/>
+  <path d="M103 149Q88 94 125 91Q151 89 160 113" fill="none" stroke="#b8a1d9" stroke-width="4"/>
+  <rect x="98" y="133" width="19" height="35" rx="9" fill="#333142" stroke="#b8a1d9" stroke-width="2"/>
+  <path d="M104 141V158" stroke="#cbbce1" stroke-width="2" stroke-linecap="round"/>
+ </g>
+ <!-- Desk -->
+ <path d="M26 310H410" stroke="#0d1117" stroke-width="14" stroke-linecap="round"/>
+ <rect x="21" y="302" width="394" height="12" rx="5" fill="url(#desk-edge)" stroke="#63758c"/>
+ <path d="M53 316L42 415M386 316L398 415" stroke="#3f5064" stroke-width="9" stroke-linecap="round"/>
+ <path d="M193 281H321L337 300H177Z" fill="#273a4d" stroke="#627a90"/>
+ <g stroke="#7f9bb1" stroke-width="1.5" opacity=".65"><path d="M196 287H319M189 294H327M203 283L198 298M217 283L214 298M231 283L229 298M246 283V298M261 283L263 298M276 283L280 298M291 283L296 298M306 283L313 298"/></g>
+ <!-- Hands type gently -->
+ <g class="code-hand-a"><path d="M151 230Q167 232 177 265L221 282" fill="none" stroke="#4b85af" stroke-width="23" stroke-linecap="round"/><path d="M213 277Q228 273 244 282L249 288L219 289Z" fill="#e7b696" stroke="#b78669" stroke-width="1.5"/></g>
+ <g class="code-hand-b"><path d="M113 240Q114 271 143 282L198 291" fill="none" stroke="#79b1da" stroke-width="23" stroke-linecap="round"/><path d="M191 285Q205 281 221 291L226 298L194 298Z" fill="#edc4a4" stroke="#b78669" stroke-width="1.5"/></g>
+ <!-- Mug and plant -->
+ <path d="M365 276H386V296Q375 302 365 296Z" fill="#cbb6df" stroke="#9181a9" stroke-width="1.5"/><path d="M386 280Q400 280 391 292H386" fill="none" stroke="#cbb6df" stroke-width="3"/>
+ <path d="M371 267Q366 260 373 253M381 267Q376 259 383 250" fill="none" stroke="#b8a1d9" stroke-width="2" stroke-linecap="round" class="cup-steam"/>
+ <path d="M31 281H53L49 302H36Z" fill="#9b825e"/><path d="M43 284V257M43 277Q24 276 26 262Q42 260 43 277M43 269Q43 252 57 254Q60 269 43 269" fill="#6b9f85" stroke="#8fbc8f" stroke-width="1.5"/>
+</g><path d="M456 82V514" stroke="#30363d"/><text x="498" y="113" font-size="34" fill="#f0f6fc" font-weight="700">Eshan Ashwani Gupta</text><text x="498" y="148" font-size="21" fill="#79c0ff" >GenAI &amp; Agentic AI Developer</text><path d="M498 174H1156" stroke="#30363d"/><text x="498" y="217" font-size="18" fill="#d2a86a" >building</text><text x="643" y="217" font-size="20" fill="#dce5ef" >Ryujin AI</text><text x="498" y="260" font-size="18" fill="#d2a86a" >focus</text><text x="643" y="260" font-size="20" fill="#dce5ef" >Multi-agent systems / RAG</text><text x="498" y="303" font-size="18" fill="#d2a86a" >backend</text><text x="643" y="303" font-size="20" fill="#dce5ef" >Python / FastAPI / SQL</text><text x="498" y="346" font-size="18" fill="#d2a86a" >learning</text><text x="643" y="346" font-size="20" fill="#dce5ef" >LangGraph / tool calling</text><text x="498" y="389" font-size="18" fill="#d2a86a" >education</text><text x="643" y="389" font-size="20" fill="#dce5ef" >B.Tech · Electronics · 2027</text><text x="498" y="465" font-size="20" fill="#8b949e" >Models → tools → useful software.</text><text x="498" y="500" font-size="18" fill="#8fbc8f" >@eshan202005</text><path d="M26 535H1174" stroke="#30363d"/><text x="28" y="574" font-size="20" fill="#8fbc8f" >❯</text><text x="55" y="574" font-size="18" fill="#b3bfce" >building with intent. learning by shipping.</text><rect x="965" y="556" width="27" height="20" rx="2" fill="#30363d"/><rect x="997" y="556" width="27" height="20" rx="2" fill="#8b949e"/><rect x="1029" y="556" width="27" height="20" rx="2" fill="#79c0ff"/><rect x="1061" y="556" width="27" height="20" rx="2" fill="#b8a1d9"/><rect x="1093" y="556" width="27" height="20" rx="2" fill="#8fbc8f"/><rect x="1125" y="556" width="27" height="20" rx="2" fill="#d2a86a"/></g></svg>
