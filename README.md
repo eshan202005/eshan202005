@@ -2,6 +2,10 @@
   <img src="assets/profile-header.svg" width="100%" alt="Eshan Ashwani Gupta, GenAI and Agentic AI Developer. B.Tech in Electronics, 2027. Building Ryujin AI with Python, FastAPI, LangGraph, multi-agent systems, and RAG." />
 </p>
 
+<p>
+  <img src="https://komarev.com/ghpvc/?username=eshan202005&amp;label=Profile%20views&amp;color=79c0ff&amp;style=flat" alt="Profile view counter" />
+</p>
+
 I build AI applications that connect language models, tools, and data — from document research to stateful agent workflows.
 
 [`ls projects/`](https://github.com/eshan202005?tab=repositories) &nbsp; · &nbsp; [`cd ryujin-ai/`](https://github.com/eshan202005/Ryujin-AI)
@@ -25,7 +29,18 @@ I build AI applications that connect language models, tools, and data — from d
 
 **CS foundations:** Data Structures & Algorithms · Object-Oriented Programming · DBMS · Operating Systems · Computer Networks
 
-### `03 / learning`
+### `03 / activity`
+
+<p>
+  <a href="https://github.com/eshan202005?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=eshan202005&amp;theme=github_dark&amp;bg_color=161b22&amp;title_color=79c0ff&amp;text_color=b3bfce&amp;border_color=30363d&amp;animation=draw&amp;duration=2" width="400" alt="GitHub statistics including public stars, commits, pull requests, issues, and repositories contributed to." /></a>
+  <a href="https://github.com/eshan202005?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=eshan202005&amp;theme=github_dark&amp;bg_color=161b22&amp;title_color=79c0ff&amp;text_color=b3bfce&amp;border_color=30363d&amp;animation=draw&amp;duration=2" width="400" alt="Languages used across Eshan's public repositories." /></a>
+</p>
+
+<a href="https://github.com/eshan202005?tab=overview"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=eshan202005&amp;theme=github_dark&amp;bg_color=161b22&amp;title_color=79c0ff&amp;text_color=b3bfce&amp;border_color=30363d&amp;animation=draw&amp;duration=2" width="100%" alt="Eshan's GitHub contribution activity over the last year." /></a>
+
+<sub>Public GitHub data. Cards refresh through the stats provider; profile views count page hits.</sub>
+
+### `04 / learning`
 
 From retrieval pipelines to stateful agents — building projects to understand the systems underneath.
 
